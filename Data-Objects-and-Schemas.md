@@ -1,6 +1,13 @@
+### API Responses
 - SeasonTeamList
-- Team
+- SeasonTeam
 - SeasonWeekList
 - SeasonWeek
 - SeasonWeekEventList
+- Event
+
+### DB Tables
+- Team
+- Season
+- SeasonWeek
 - Event
