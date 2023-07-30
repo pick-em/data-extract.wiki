@@ -4,7 +4,7 @@ Source: https://gist.github.com/nntrn/ee26cb2a0716de0947a0a4e9a157bc1c
 
 ## Teams
 1. Get all teams
-   - API: https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/teams
+   - API: http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/season/2023/teams
 2. Iterate through all teams, and get each individual team
    - API: http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2023/teams/1
 3. As needed, look at fetching:
