@@ -1,7 +1,6 @@
-# Team
-
-# Season
-
-# Game / Contest
-
-# Odds / Spread
+- SeasonTeamList
+- Team
+- SeasonWeekList
+- SeasonWeek
+- SeasonWeekEventList
+- Event
