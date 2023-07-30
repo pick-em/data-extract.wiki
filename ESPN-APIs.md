@@ -1,5 +1,24 @@
 Source: https://gist.github.com/nntrn/ee26cb2a0716de0947a0a4e9a157bc1c
 
+# Data fetch flow
+
+## Teams
+1. Get all teams
+2. Iterate through all teams, and get each individual team
+3. As needed, look at fetching:
+   - Injuries
+   - Notes
+   - ATS Records
+   - Franchise (slightly different from Team)
+   - Coaches
+   - All events/games
+
+## Seasons + Games
+1. For each season type, get all season-weeks
+2. Get each season-week
+3. For each season-week, get all events
+4. Iterate through all events, and get each event 
+
 # sports.core.api.espn.com
 
 ## Team
