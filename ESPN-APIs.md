@@ -24,14 +24,21 @@ https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons
 ### Get single season-year
 http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/{YEAR}
 
-Includes each season type
+Example:
+```
+YEAR = 2023
+http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2023
+```
+
+### Get single season-year by season-type
+https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/{YEAR}/types/{SEASON_TYPE}
+
+Season types
 ```
 Preseason
 id / type = 1
-
 Regular Season
 id / type = 2
-
 Postseason
 id / type = 3
 ```
@@ -39,5 +46,61 @@ id / type = 3
 Example:
 ```
 YEAR = 2023
-http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2023
+SEASON_TYPE = 2
+https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2023/types/2
+```
+
+## Season Week
+### Get all season weeks
+http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/{YEAR}/types/{SEASON_TYPE}/weeks
+
+Example:
+```
+YEAR = 2023
+SEASON_TYPE = 2
+http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2023/types/2/weeks
+```
+
+### Get single season week
+http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/{YEAR}/types/{SEASON_TYPE}/weeks/{SEASON_WEEK}
+
+Example:
+```
+YEAR = 2023
+SEASON_TYPE = 2
+SEASON_WEEK = 1
+http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2023/types/2/weeks/1
+```
+
+## Event (aka Game)
+### Get all events for single season week
+http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/{YEAR}/types/{SEASON_TYPE}/weeks/{SEASON_WEEK}/events
+
+Example:
+```
+YEAR = 2023
+SEASON_TYPE = 2
+SEASON_WEEK = 1
+http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/2023/types/2/weeks/1/events
+```
+
+### Get single event by ID
+http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/{EVENT_ID}
+
+Example:
+```
+EVENT_ID = 401547353 (KC Chiefs vs DET Lions)
+http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401547353
+
+# Odds
+## Get Odds for a single event + competition by ID
+http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/{EVENT_ID}/competitions/{COMPETITION_ID}/odds
+
+*NOTE: Event and Competition IDs appear to be the same thing*
+
+Example:
+```
+EVENT_ID = 401547353
+COMPETITION_ID = 401547353
+http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401547353/competitions/401547353/odds
 ```
