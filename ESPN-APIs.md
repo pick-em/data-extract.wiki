@@ -91,6 +91,7 @@ Example:
 ```
 EVENT_ID = 401547353 (KC Chiefs vs DET Lions)
 http://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401547353
+```
 
 # Odds
 ## Get Odds for a single event + competition by ID
