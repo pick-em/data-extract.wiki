@@ -29,7 +29,7 @@ Source: https://gist.github.com/nntrn/ee26cb2a0716de0947a0a4e9a157bc1c
 
 ## Team
 ### Get all teams
-https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/teams?limit=32
+https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/{YEAR}/teams?limit=32
 
 ### Get single team
 Data for individual team by team ID
