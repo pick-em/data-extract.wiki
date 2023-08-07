@@ -19,6 +19,7 @@ GCS Bucket: pickem-data-extract-dev
 pickem-data-extract-dev/
   |__ fetch-teams/
     |__ <timestamp>/
+      |__  debug.log
       |__  teams-list.json
       |__  <team_id_1>-<team_slug>.json
       |__  <team_id_2>-<team_slug>.json
